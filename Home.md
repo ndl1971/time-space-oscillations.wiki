@@ -10,7 +10,7 @@ This wiki is designed for **students, researchers, and enthusiasts**, guiding yo
 
 ## What You Will Find Here
 
-1. **[ What is Time–Space Oscillation? (Intuitive View)](https://github.com/ndl1971/time-space-oscillations/wiki/1.-What-is-Time%E2%80%93Space-Oscillation%3F-(Intuitive-View))**  
+1. **[ What is Time–Space Oscillation? (Intuitive View)](/1.-What-is-Time%E2%80%93Space-Oscillation%3F-(Intuitive-View))**  
    Learn about what is TSO?
 
 2. **[Why Oscillations in Time and Space?](https://github.com/ndl1971/time-space-oscillations/wiki/2.-Why-Oscillations-in-Time-and-Space%3F)**  
