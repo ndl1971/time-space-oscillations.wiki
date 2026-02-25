@@ -10,31 +10,39 @@ This wiki is designed for **students, researchers, and enthusiasts**, guiding yo
 
 ## What You Will Find Here
 
-1. **[Complex Numbers Explained (Intuitive Foundations)](#complex-numbers-explained-intuitive-foundations)**  
+1. **[ What is Time–Space Oscillation? (Intuitive View)](https://github.com/ndl1971/time-space-oscillations/wiki/1.-What-is-Time%E2%80%93Space-Oscillation%3F-(Intuitive-View))**  
+   Learn about what is TSO?
+
+2. **[Why Oscillations in Time and Space?](https://github.com/ndl1971/time-space-oscillations/wiki/2.-Why-Oscillations-in-Time-and-Space%3F)**  
    Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO.  
 
-2. **[Time Dilation, Lorentz Contraction, and Phase Dynamics](#time-dilation-lorentz-contraction-and-phase-dynamics)**  
+3. **[Complex Numbers Explained (Intuitive Foundations)](https://github.com/ndl1971/time-space-oscillations/wiki/3.-Complex-Numbers-Explained-(Intuitive-Foundations))**  
+   Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO.  
+
+4. **[Time Dilation, Lorentz Contraction, and Phase Dynamics](https://github.com/ndl1971/time-space-oscillations/wiki/4.-Time-Dilation-and-Length-Contraction)**  
    Understand how time and space oscillations lead to relativistic effects and emergent real-valued metrics.  
 
-3. **[TSO and Quantum Mechanics](#tso-and-quantum-mechanics)**  
+5. **[TSO and Quantum Mechanics](https://github.com/ndl1971/time-space-oscillations/wiki/6.-TSO-and-QM)**  
    See how uncertainty, spin, and probabilistic outcomes naturally arise from TSO dynamics.  
 
-4. **[Time–Space Fields](#time-space-fields)**  
+6. **[Time–Space Fields](https://github.com/ndl1971/time-space-oscillations/wiki/5.-The-field-Time-and-Space)**  
    Explore the definition of TSO fields, particle identity, spin, and gravity as phase-gradient effects.  
 
-5. **[TSO Field Equations and Interactions](#tso-field-equations-and-interactions)**  
+7. **[TSO, Particles, Spin, Gravity](https://github.com/ndl1971/time-space-oscillations/wiki/7.-TSO,-Particles,-Spin,-Gravity)**  
+   Discover the relations to TSO as the self referring structure behind particle identity, spin and gravity. 
+
+
+8. **[TSO Field Equations and Interactions](https://github.com/ndl1971/time-space-oscillations/wiki/8.-TSO-Field-Equations,-Particle-Interactions,-and-Observable-Phenomena
+)**  
    Discover single-particle and multi-particle dynamics, Compton frequency, and emergent phenomena.  
 
-6. **[TSO as Harmonic-Driven Oscillators](#tso-as-harmonic-driven-oscillators)**  
-   Learn how TSO fields behave as coupled harmonic oscillators, giving rise to synchronization, phase gradients, and interactions.  
-
-7. **[Concrete Examples / Everyday Units](#tso-in-everyday-units-making-time-space-oscillations-tangible)**  
+9. **[Concrete Examples / Everyday Units](https://github.com/ndl1971/time-space-oscillations/wiki/9.--TSO-in-Everyday-Units:-Making-Time%E2%80%93Space-Oscillations-Tangible)**  
    Translate TSO into tangible numbers and units — Compton frequencies, Planck scales, and gravity effects.  
 
-8. **[Comparison with Existing Frameworks](#tso-compared-to-existing-frameworks)**  
+10. **[Comparison with Existing Frameworks](https://github.com/ndl1971/time-space-oscillations/wiki/A10.-TSO-Compared-to-Existing-Frameworks)**  
    Understand how TSO generalizes QM, EM, string theory, and dynamic entropy, while preserving time and space as fundamental.  
 
-9. **[Get Involved / Join the TSO Team](#tso-get-involved)**  
+11. **[Get Involved / Join the TSO Team](https://github.com/ndl1971/time-space-oscillations/wiki/A11.-Get-Involved:-Join-the-TSO-Team)**  
    Find out how to contribute to TSO, from simulations and derivations to visualizations and outreach.
 
 ---
