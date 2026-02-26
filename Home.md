@@ -14,7 +14,7 @@ This wiki is designed for **students, researchers, and enthusiasts**, guiding yo
    Learn about what is TSO?
 
 2. **[Why Oscillations in Time and Space?](/ndl1971/time-space-oscillations/wiki/2.-Why-Oscillations-in-Time-and-Space%3F)**  
-   Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO.  
+   Learn why Time and Space can be treated as oscillatory and its euclidean metric we face every day is naturally emergent out of these oscillatory relations.  
 
 3. **[Complex Numbers Explained (Intuitive Foundations)](/ndl1971/time-space-oscillations/wiki/3.-Complex-Numbers-Explained-(Intuitive-Foundations))**  
    Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO.  
