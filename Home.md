@@ -17,7 +17,7 @@ This wiki is designed for **students, researchers, and enthusiasts**, guiding yo
    Motivations for a Time and Space that are  oscillatory in its fundamentals rather than linear.  
 
 3. **[Complex Numbers Explained (Intuitive Foundations)](/ndl1971/time-space-oscillations/wiki/3.-Complex-Numbers-Explained-(Intuitive-Foundations))**  
-   Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO.  
+   Learn why complex numbers exist, how they are represented, and why complex-conjugate oscillations are central to TSO. Here we also explain how our euclidean or linear notion of space and time emerges naturally out of oscillatory relations. 
 
 4. **[Time Dilation, Lorentz Contraction, and Phase Dynamics](/ndl1971/time-space-oscillations/wiki/4.-Time-Dilation-and-Length-Contraction)**  
    Understand how time and space oscillations lead to relativistic effects and emergent real-valued metrics.  
